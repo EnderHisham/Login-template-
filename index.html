@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up/log in page</title>
+</head>
+<body class="items-center justify-center bg-slate-700 overflow-x-hidden">
+  
+  <center>  <div class="border pt-2 border-slate-600 rounded-lg  relative md:top-[160px] bg-slate-600 justify-center h-[500px] md:w-[400px] w-[300px] top-[80px] text-center flex-col"> 
+  
+        <h1 class="text-4xl font-['JetBrains_Mono'] text-gray-100">Dassto Tools</h1>
+        
+          <p class="text-white text-3xl relative top-7">Log In</p>
+          <input placeholder="Email" class="focus:outline-none  text-center relative md:left-[90px] rounded-md top-[50px] border" type="text">
+          <input placeholder="Password" class="focus:outline-none text-center relative top-[70px] rounded-md md:top-[100px] md:right-[87px] border" type="text">
+        <br><a href="#">  <button class="relative top-[100px] hover:text-slate-200 text-white ">forgot Password</button>
+        </a>
+        <br><a href="#">  <button class="relative top-[100px] hover:text-emerald-600 text-emerald-500 ">Don't have an account</button><br></a>
+          <button class="relative top-[120px] hover:bg-emerald-600 bg-emerald-500 w-[60px]  text-white">Log In</button><br>
+          
+          <br><br>
+          <button class="relative top-[120px] hover:bg-gray-300 bg-gray-200 w-[160px] text-3xl text-green-500">Google  <i class="fa-brands fa-google"></i> </button>
+         <br><br>
+         <button class="relative top-[120px] hover:bg-gray-300 bg-gray-200 w-[160px] text-3xl text-gray-600">Github <i class="fa-brands fa-github"></i> </button>
+    
+        </div>
+        
+  </center>  
+   
+</body>
+<script>
+const sw = screen.width
+console.log(sw)
+if(sw < 72){
+  while(true){
+    alert("screen is width is too short for website to work")
+  } 
+}
+else if(sw < 260){
+   alert(`screen width is ${sw}px \n\n  which is low and could make the website glitcher `)
+}
+
+
+</script>
+</html>
